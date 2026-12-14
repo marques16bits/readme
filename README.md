@@ -1,11 +1,12 @@
+
 <div align="center">
 
 <!-- ======= BANNER ======= -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Olá,%20eu%20sou%20IanMarques&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dev%20%E2%80%A2%20Estudante%20%E2%80%A2%20Nerd%20%20&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Ian%20Marques&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=16" width="100%"/>
 
 <!-- ======= DIGITANDO ======= -->
 <a href="https://github.com/marques16bits">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=600&lines=Transformando+caf%C3%A9+em+c%C3%B3digo+%E2%98%95;Estudante+de+SEU_USUARIO+na+Anhanguera;Apaixonado+por+tecnologia+e+quadrinhos+%F0%9F%93%9A;Sempre+aprendendo+algo+novo+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Computer+Science+Student;Java+%7C+Spring+Boot+%7C+PostgreSQL;Transformando+caf%C3%A9+em+c%C3%B3digo;Always+learning+something+new" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -16,9 +17,12 @@
 
 <br/><br/>
 
+![Status](https://img.shields.io/badge/Open%20to%20Work-Estágio%20%7C%20Júnior-22C55E?style=for-the-badge)
+
+<br/>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iancmarques/)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/marques16bits)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/marques16bits)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ianmarquesbr@gmail.com)
 
 </div>
@@ -27,41 +31,280 @@
 
 ## 👋 Sobre mim
 
-```js
-const eu = {
-  nome: "IanMarques",
-  idade: 21,
-  localizacao: "Brasil 🇧🇷",
-  faculdade: "Anhanguera",
-  curso: "Ciencias da Computação",
-  semestre: "2º semestre",
-  focoAtual: ["Java", "Beck-end"],
-  aprendendo: ["AWS", "POO"],
-  hobbies: ["Programar", "Ler", "Jogar"],
-  frase: "Código bom é código que outra pessoa entende. 💜",
-};
+Sou estudante de Ciência da Computação, apaixonado por tecnologia e desenvolvimento de software, com foco em **Java Backend e no ecossistema Spring**.
+
+Minha formação é direcionada ao desenvolvimento de APIs REST, bancos de dados, arquitetura de software, testes automatizados e construção de aplicações seguras, eficientes e escaláveis.
+
+Atualmente, busco minha primeira oportunidade profissional como **Estagiário em Desenvolvimento de Software ou Desenvolvedor Java Júnior**, preferencialmente em trabalho remoto.
+
+```java
+public class Developer {
+
+    String nome = "Ian Marques";
+    int idade = 21;
+    String localizacao = "São Paulo, Brasil";
+    String faculdade = "Anhanguera";
+    String curso = "Ciência da Computação";
+
+    String[] foco = {
+        "Java",
+        "Backend Development",
+        "Spring Boot",
+        "Software Engineering"
+    };
+
+    String[] hobbies = {
+        "Programar",
+        "Ler",
+        "Jogar",
+        "Café",
+        "Música"
+    };
+
+    boolean openToWork = true;
+    boolean alwaysLearning = true;
+
+}
 ```
 
 ---
 
-## 🛠️ Stack & Linguagens
+## 🛠️ Stack & Tecnologias
+
+As tecnologias abaixo representam conhecimentos adquiridos, ferramentas utilizadas e competências que fazem parte da minha trilha de especialização profissional.
 
 <div align="center">
 
-### 💻 Linguagens
-<img src="https://skillicons.dev/icons?i=js,java,php&perline=10" alt="linguagens"/>
+### ☕ Linguagens de Programação
+
+<img src="https://skillicons.dev/icons?i=java,js,php,bash&perline=10" alt="linguagens"/>
+
+Java • JavaScript • PHP • SQL • Bash
 
 ### 🌐 Front-end
+
 <img src="https://skillicons.dev/icons?i=html,css,react&perline=10" alt="frontend"/>
 
-### ⚙️ Back-end & Banco de dados
-<img src="https://skillicons.dev/icons?i=nodejs,django,mysql,postgres,mongodb,sqlite&perline=10" alt="backend"/>
+HTML5 • CSS3 • React
 
-### 🧰 Ferramentas
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,discord&perline=10" alt="ferramentas"/>
+### ⚙️ Backend Development
+
+<img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle,nodejs,django&perline=10" alt="backend"/>
+
+Java 17/21 • Spring Boot • Spring MVC  
+Spring Data JPA • Spring Security • Hibernate  
+Maven • Gradle • Node.js • Django
+
+### 🗄️ Bancos de Dados
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,sqlite,redis&perline=10" alt="database"/>
+
+PostgreSQL • MySQL • MongoDB • SQLite • Redis
+
+### ☁️ Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,bash&perline=10" alt="devops"/>
+
+AWS • Docker • Docker Compose  
+GitHub Actions • CI/CD • Linux
+
+### 📨 Mensageria
+
+<img src="https://skillicons.dev/icons?i=kafka,rabbitmq&perline=10" alt="mensageria"/>
+
+Apache Kafka • RabbitMQ
+
+### 🧪 Testes & Documentação
+
+<img src="https://skillicons.dev/icons?i=postman&perline=10" alt="testes"/>
+
+![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Mockito](https://img.shields.io/badge/Mockito-6DB33F?style=for-the-badge)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+### 🧰 Ferramentas de Desenvolvimento
+
+<img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,notion,discord&perline=10" alt="ferramentas"/>
+
+Git • GitHub • IntelliJ IDEA • VS Code  
+Postman • Notion • Terminal
 
 </div>
 
+---
+
+## 🧠 Computer Science & Engineering
+
+<details>
+<summary><b>☕ Java & Fundamentos de Programação</b></summary>
+<br/>
+
+- Java SE 17 e 21
+- Variáveis e tipos de dados
+- Operadores aritméticos e lógicos
+- Estruturas condicionais
+- Estruturas de repetição
+- Arrays e matrizes
+- Métodos e funções
+- Manipulação de Strings
+- Collections Framework
+- List, Set e Map
+- Generics
+- Lambda Expressions
+- Stream API
+- Exception Handling
+- Java I/O e NIO
+- Manipulação de arquivos
+- Multithreading
+- Concorrência
+- Estruturas de dados
+- Algoritmos
+- Complexidade de algoritmos — Big O
+
+</details>
+
+<details>
+<summary><b>🏗️ Programação Orientada a Objetos</b></summary>
+<br/>
+
+- Classes e objetos
+- Construtores
+- Encapsulamento
+- Herança
+- Polimorfismo
+- Abstração
+- Interfaces
+- Composição
+- Princípios SOLID
+- Clean Code
+- Design Patterns
+- Refatoração
+- Separação de responsabilidades
+
+</details>
+
+<details>
+<summary><b>⚙️ Spring Boot & Backend Development</b></summary>
+<br/>
+
+- Spring Framework
+- Spring Boot
+- Spring MVC
+- Spring Data JPA
+- Spring Security
+- Hibernate ORM
+- APIs RESTful
+- CRUD
+- Injeção de dependências
+- Inversão de controle
+- DTOs
+- Bean Validation
+- Exception Handling
+- Global Exception Handler
+- Controller, Service e Repository
+- JSON
+- Métodos HTTP
+- HTTP Status Codes
+- Swagger / OpenAPI
+- Paginação e ordenação
+- Autenticação e autorização
+- JWT
+- OAuth 2.0
+
+</details>
+
+<details>
+<summary><b>🗄️ Banco de Dados & Persistência</b></summary>
+<br/>
+
+- SQL e NoSQL
+- PostgreSQL
+- MySQL
+- MongoDB
+- SQLite
+- Redis
+- Modelagem de dados
+- MER e DER
+- Bancos de dados relacionais
+- Chaves primárias e estrangeiras
+- Relacionamentos entre entidades
+- JOINs
+- Subqueries
+- Normalização
+- Índices
+- Transações
+- Propriedades ACID
+- Hibernate
+- Java Persistence API
+- Otimização de consultas
+
+</details>
+
+<details>
+<summary><b>🧪 Testes & Qualidade de Software</b></summary>
+<br/>
+
+- JUnit 5
+- Mockito
+- Testes unitários
+- Testes de integração
+- Testes de APIs
+- Test Driven Development — TDD
+- Debugging
+- Postman
+- Clean Code
+- Refatoração
+- Tratamento de erros
+- Documentação técnica
+
+</details>
+
+<details>
+<summary><b>☁️ Cloud Computing & DevOps</b></summary>
+<br/>
+
+- Amazon Web Services — AWS
+- Amazon EC2
+- Amazon S3
+- Amazon RDS
+- Docker
+- Docker Compose
+- Dockerfile
+- Containers
+- Imagens e volumes
+- GitHub Actions
+- CI/CD
+- Linux
+- Bash / Shell
+- Deploy de aplicações
+- Variáveis de ambiente
+- Automação de processos
+- Versionamento de código
+
+</details>
+
+<details>
+<summary><b>🏛️ Arquitetura de Software & Mensageria</b></summary>
+<br/>
+
+- Arquitetura em camadas
+- Arquitetura MVC
+- Arquitetura monolítica
+- Microsserviços
+- Sistemas distribuídos
+- Apache Kafka
+- RabbitMQ
+- Comunicação síncrona e assíncrona
+- Mensageria
+- Event-Driven Architecture
+- Cache
+- Redis
+- Escalabilidade
+- Protocolos HTTP e HTTPS
+- Segurança de aplicações
+
+</details>
 
 ---
 
@@ -71,21 +314,146 @@ const eu = {
 
 | 🏫 Instituição | 📚 Curso | 📅 Período | 📍 Status |
 |:---:|:---:|:---:|:---:|
-| **Anhanguera** | Ciências da computação | 06 – 47 | 🟢 Cursando |
+| **Anhanguera** | Ciência da Computação | 2026 – 2030 | 🟢 Cursando |
 
 </div>
 
 <details>
-<summary><b>📖 Matérias e projetos da faculdade</b></summary>
+<summary><b>📖 Áreas de estudo da faculdade</b></summary>
 <br/>
 
-- 🧮 Algoritmos e Estruturas de Dados
-- 🗄️ Banco de Dados
-- 🌐 Desenvolvimento Web
-- 🧠 Engenharia de Software
-- 🔐 Redes e Segurança
+- Algoritmos e Estruturas de Dados
+- Lógica de Programação
+- Programação Orientada a Objetos
+- Banco de Dados
+- Modelagem de Dados
+- Desenvolvimento Web
+- Engenharia de Software
+- Sistemas Operacionais
+- Arquitetura de Computadores
+- Redes de Computadores
+- Segurança da Informação
+- Pensamento Computacional
 
 </details>
+
+---
+
+## 📜 Formação Complementar
+
+<div align="center">
+
+[![DIO](https://img.shields.io/badge/DIO-Digital%20Innovation%20One-EC4899?style=for-the-badge)](https://www.dio.me/)
+
+</div>
+
+- Fundamentos da Sintaxe da Linguagem Java
+- Bootcamps e desafios de programação
+- Formação em desenvolvimento Backend
+- Estudos complementares de Engenharia de Software
+
+---
+
+## 🧩 Coding Challenges
+
+<div align="center">
+
+[![Codewars](https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white)](https://www.codewars.com/)
+[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/)
+[![Exercism](https://img.shields.io/badge/Exercism-604FCD?style=for-the-badge&logo=exercism&logoColor=white)](https://exercism.org/)
+
+</div>
+
+Prática de resolução de problemas com foco em:
+
+- Java
+- Lógica de programação
+- Algoritmos
+- Estruturas de dados
+- Pensamento computacional
+- Otimização de código
+- Preparação para entrevistas técnicas
+
+---
+
+## 🚀 Projetos & Portfólio
+
+<div align="center">
+
+[![Repositories](https://img.shields.io/badge/Explorar%20meus%20repositórios-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marques16bits?tab=repositories)
+
+</div>
+
+### 📌 Roadmap de Projetos Backend
+
+| Projeto | Tecnologias | Status |
+|:---|:---|:---:|
+| API de gerenciamento de tarefas | Java, Spring Boot, PostgreSQL | 📋 Planejado |
+| Sistema de transações bancárias | Java, Spring Boot, JPA | 📋 Planejado |
+| Sistema de venda de ingressos | Java, PostgreSQL, Spring Boot | 📋 Planejado |
+| API de e-commerce | Spring Boot, PostgreSQL, Redis | 📋 Planejado |
+| Sistema de autenticação | Spring Security, JWT | 📋 Planejado |
+| Sistema de mensageria | Java, RabbitMQ, Kafka | 📋 Planejado |
+| API de gerenciamento financeiro | Java, Spring Boot, PostgreSQL | 📋 Planejado |
+| Aplicação em nuvem | AWS, Docker, CI/CD | 📋 Planejado |
+
+---
+
+## 🏗️ Backend Architecture
+
+<div align="center">
+
+```mermaid
+flowchart TD
+    A[Client / Frontend] --> B[REST API]
+    B --> C[Spring Security]
+    C --> D[Controller]
+    D --> E[Service]
+    E --> F[Repository]
+    F --> G[(PostgreSQL)]
+    E -.-> H[(Redis)]
+    E -.-> I[RabbitMQ / Kafka]
+
+    style A fill:#6366f1,color:#fff
+    style B fill:#a855f7,color:#fff
+    style C fill:#7c3aed,color:#fff
+    style D fill:#2563eb,color:#fff
+    style E fill:#16a34a,color:#fff
+    style F fill:#0891b2,color:#fff
+    style G fill:#336791,color:#fff
+    style H fill:#dc2626,color:#fff
+    style I fill:#ea580c,color:#fff
+```
+
+*Modelo de arquitetura que faz parte da minha trilha de estudos.*
+
+</div>
+
+---
+
+## 🤝 Soft Skills
+
+<div align="center">
+
+![Problem Solving](https://img.shields.io/badge/Problem%20Solving-6366F1?style=for-the-badge)
+![Teamwork](https://img.shields.io/badge/Teamwork-A855F7?style=for-the-badge)
+![Communication](https://img.shields.io/badge/Communication-2563EB?style=for-the-badge)
+![Adaptability](https://img.shields.io/badge/Adaptability-16A34A?style=for-the-badge)
+![Continuous Learning](https://img.shields.io/badge/Continuous%20Learning-F59E0B?style=for-the-badge)
+
+</div>
+
+- Pensamento analítico
+- Resolução de problemas
+- Comunicação
+- Trabalho em equipe
+- Organização
+- Adaptabilidade
+- Proatividade
+- Responsabilidade
+- Aprendizado contínuo
+- Inglês técnico
 
 ---
 
@@ -94,56 +462,52 @@ const eu = {
 <div align="center">
 
 <img height="180" src="https://github-readme-stats.vercel.app/api?username=marques16bits&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats"/>
+
 <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marques16bits&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=marques16bits&theme=tokyonight&hide_border=true" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=marques16bits&theme=tokyonight&hide_border=true" alt="streak"/>
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=marques16bits&theme=tokyo-night&hide_border=true&area=true" alt="atividade" width="95%"/>
 
-<br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=SEU_USUARIO&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trofeus"/>
-
 </div>
 
 ---
 
-## 🚀 Projetos em Destaque
+## 🏆 GitHub Trophies
 
 <div align="center">
 
-<a href="https://github.com/SEU_USUARIO/PROJETO_1">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=PROJETO_1&theme=tokyonight&hide_border=true" alt="projeto 1"/>
-</a>
-<a href="https://github.com/SEU_USUARIO/PROJETO_2">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=PROJETO_2&theme=tokyonight&hide_border=true" alt="projeto 2"/>
-</a>
-
-<a href="https://github.com/SEU_USUARIO/PROJETO_3">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=PROJETO_3&theme=tokyonight&hide_border=true" alt="projeto 3"/>
-</a>
-<a href="https://github.com/SEU_USUARIO/PROJETO_4">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=PROJETO_4&theme=tokyonight&hide_border=true" alt="projeto 4"/>
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=marques16bits&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trofeus"/>
 
 </div>
 
 ---
 
-## 🎯 Metas & Curiosidades
+## 🎯 Metas Profissionais
 
 <details>
-<summary><b>🔭 Metas atuais</b></summary>
+<summary><b>🔭 Roadmap de carreira</b></summary>
 <br/>
 
-- [ ] Concluir a faculdade
-- [ ] Contribuir com um projeto open source
-- [ ] Publicar um projeto pessoal completo
-- [ ] Trabalhar em banco
+- [ ] Concluir a graduação em Ciência da Computação
+- [ ] Conquistar minha primeira vaga em tecnologia
+- [ ] Dominar Java e Programação Orientada a Objetos
+- [ ] Dominar o ecossistema Spring
+- [ ] Desenvolver APIs REST completas
+- [ ] Dominar PostgreSQL
+- [ ] Aprender testes automatizados
+- [ ] Dominar Docker e Docker Compose
+- [ ] Implementar pipelines de CI/CD
+- [ ] Desenvolver aplicações na AWS
+- [ ] Aprender arquitetura de microsserviços
+- [ ] Contribuir com projetos Open Source
+- [ ] Construir um portfólio profissional
+- [ ] Trabalhar no setor bancário ou financeiro
+- [ ] Conquistar uma oportunidade internacional
 
 </details>
 
@@ -154,15 +518,50 @@ const eu = {
 - ☕ Funciono à base de café
 - 🎮 Jogo COD nas horas vagas
 - 🎧 Programo ouvindo TRAP
+- 📚 Gosto de livros e quadrinhos
+- 💻 Apaixonado por tecnologia
+- 🚀 Sempre aprendendo algo novo
 
 </details>
 
 ---
 
+## 💼 Disponibilidade Profissional
+
 <div align="center">
 
-### 💬 Vamos conversar?
-*Sempre aberto a trocar ideia sobre código, carreira ou quadrinhos.*
+![Estagio](https://img.shields.io/badge/Estágio-Disponível-22C55E?style=for-the-badge)
+![Junior](https://img.shields.io/badge/Java%20Júnior-Disponível-22C55E?style=for-the-badge)
+![Remote](https://img.shields.io/badge/Remote-Available-6366F1?style=for-the-badge)
+
+</div>
+
+Interesse em oportunidades de:
+
+- Estágio em Desenvolvimento de Software
+- Estágio em Java Backend
+- Desenvolvedor Java Júnior
+- Backend Developer Junior
+- Software Engineer Intern
+- Engenharia de Software
+- Tecnologia bancária e financeira
+
+---
+
+<div align="center">
+
+## 💬 Vamos conversar?
+
+*Sempre aberto a trocar ideias sobre código, tecnologia, carreira ou quadrinhos.*
+
+[![LinkedIn](https://img.shields.io/badge/Conecte--se%20comigo-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/iancmarques/)
+[![Email](https://img.shields.io/badge/Entre%20em%20contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ianmarquesbr@gmail.com)
+
+<br/>
+
+### 💜 "Código bom é código que outra pessoa entende."
+
+**Building solutions. Solving problems. Evolving every day.**
 
 <br/>
 
