@@ -2,9 +2,11 @@
 <div align="center">
 
 <!-- ======= BANNER ======= -->
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18,24&height=220&section=header&text=Ian%20Marques&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Java%20Backend%20Developer%20%7C%20Computer%20Science%20Student&descAlignY=58&descSize=16" width="100%"/>
 
-<!-- ======= DIGITANDO ======= -->
+<!-- ======= TYPING SVG ======= -->
+
 <a href="https://github.com/marques16bits">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A855F7&center=true&vCenter=true&width=700&lines=Java+Backend+Developer;Computer+Science+Student;Java+%7C+Spring+Boot+%7C+PostgreSQL;Transformando+caf%C3%A9+em+c%C3%B3digo;Always+learning+something+new" alt="Typing SVG"/>
 </a>
@@ -31,7 +33,7 @@
 
 ## 👋 Sobre mim
 
-Sou estudante de Ciência da Computação, apaixonado por tecnologia e desenvolvimento de software, com foco em **Java Backend e no ecossistema Spring**.
+Sou estudante de Ciência da Computação, apaixonado por tecnologia, desenvolvimento de software e resolução de problemas, com foco em **Java Backend e no ecossistema Spring**.
 
 Minha formação é direcionada ao desenvolvimento de APIs REST, bancos de dados, arquitetura de software, testes automatizados e construção de aplicações seguras, eficientes e escaláveis.
 
@@ -71,7 +73,7 @@ public class Developer {
 
 ## 🛠️ Stack & Tecnologias
 
-As tecnologias abaixo representam conhecimentos adquiridos, ferramentas utilizadas e competências que fazem parte da minha trilha de especialização profissional.
+As tecnologias abaixo representam conhecimentos adquiridos, ferramentas utilizadas e competências em desenvolvimento na minha trilha de especialização profissional.
 
 <div align="center">
 
@@ -91,8 +93,10 @@ HTML5 • CSS3 • React
 
 <img src="https://skillicons.dev/icons?i=java,spring,hibernate,maven,gradle,nodejs,django&perline=10" alt="backend"/>
 
-Java 17/21 • Spring Boot • Spring MVC  
-Spring Data JPA • Spring Security • Hibernate  
+Java 17/21 • Spring Boot • Spring MVC
+
+Spring Data JPA • Spring Security • Hibernate
+
 Maven • Gradle • Node.js • Django
 
 ### 🗄️ Bancos de Dados
@@ -105,7 +109,8 @@ PostgreSQL • MySQL • MongoDB • SQLite • Redis
 
 <img src="https://skillicons.dev/icons?i=aws,docker,githubactions,linux,bash&perline=10" alt="devops"/>
 
-AWS • Docker • Docker Compose  
+AWS • Docker • Docker Compose
+
 GitHub Actions • CI/CD • Linux
 
 ### 📨 Mensageria
@@ -116,19 +121,31 @@ Apache Kafka • RabbitMQ
 
 ### 🧪 Testes & Documentação
 
-<img src="https://skillicons.dev/icons?i=postman&perline=10" alt="testes"/>
-
 ![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
 ![Mockito](https://img.shields.io/badge/Mockito-6DB33F?style=for-the-badge)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
+### 🔐 Segurança & APIs
+
+![REST API](https://img.shields.io/badge/REST_API-6366F1?style=for-the-badge)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
+![OAuth](https://img.shields.io/badge/OAuth_2.0-A855F7?style=for-the-badge)
+![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+
 ### 🧰 Ferramentas de Desenvolvimento
 
 <img src="https://skillicons.dev/icons?i=git,github,idea,vscode,postman,notion,discord&perline=10" alt="ferramentas"/>
 
-Git • GitHub • IntelliJ IDEA • VS Code  
+Git • GitHub • IntelliJ IDEA • VS Code
+
 Postman • Notion • Terminal
+
+### 💻 Sistemas Operacionais
+
+<img src="https://skillicons.dev/icons?i=apple,linux,windows&perline=10" alt="sistemas"/>
+
+macOS • Linux • Windows
 
 </div>
 
@@ -306,6 +323,24 @@ Postman • Notion • Terminal
 
 </details>
 
+<details>
+<summary><b>🔀 Git & Versionamento</b></summary>
+<br/>
+
+- Git e GitHub
+- Commits
+- Branches
+- Merge
+- Rebase
+- Pull Requests
+- Resolução de conflitos
+- Conventional Commits
+- Git Flow
+- Versionamento colaborativo
+- Documentação de repositórios
+
+</details>
+
 ---
 
 ## 🎓 Formação Acadêmica
@@ -349,7 +384,7 @@ Postman • Notion • Terminal
 
 - Fundamentos da Sintaxe da Linguagem Java
 - Bootcamps e desafios de programação
-- Formação em desenvolvimento Backend
+- Estudos de desenvolvimento Backend
 - Estudos complementares de Engenharia de Software
 
 ---
@@ -365,7 +400,7 @@ Postman • Notion • Terminal
 
 </div>
 
-Prática de resolução de problemas com foco em:
+Prática e estudos de resolução de problemas com foco em:
 
 - Java
 - Lógica de programação
@@ -402,8 +437,6 @@ Prática de resolução de problemas com foco em:
 
 ## 🏗️ Backend Architecture
 
-<div align="center">
-
 ```mermaid
 flowchart TD
     A[Client / Frontend] --> B[REST API]
@@ -425,6 +458,8 @@ flowchart TD
     style H fill:#dc2626,color:#fff
     style I fill:#ea580c,color:#fff
 ```
+
+<div align="center">
 
 *Modelo de arquitetura que faz parte da minha trilha de estudos.*
 
@@ -461,27 +496,47 @@ flowchart TD
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=marques16bits&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="stats"/>
+<a href="https://github.com/marques16bits">
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=marques16bits&theme=tokyonight" alt="Estatísticas"/>
+  <img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=marques16bits&theme=tokyonight" alt="Linguagens"/>
+</a>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marques16bits&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top langs"/>
+<br/>
 
-<br/><br/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=marques16bits&theme=tokyonight" alt="Commits por linguagem"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=marques16bits&theme=tokyonight&utcOffset=-3" alt="Horários produtivos"/>
 
-<img src="https://streak-stats.demolab.com/?user=marques16bits&theme=tokyonight&hide_border=true" alt="streak"/>
+<br/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=marques16bits&theme=tokyo-night&hide_border=true&area=true" alt="atividade" width="95%"/>
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=marques16bits&theme=tokyonight" alt="Atividade do GitHub"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Trophies
+## 🔥 Contribuições
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=marques16bits&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trofeus"/>
+<img width="90%" src="https://streak-stats.demolab.com?user=marques16bits&theme=tokyonight&hide_border=true&locale=pt_BR" alt="GitHub Streak"/>
+
+<br/>
+
+<a href="https://github.com/marques16bits">
+  <img width="98%" src="https://ghchart.rshah.org/a855f7/marques16bits" alt="Calendário de contribuições"/>
+</a>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+![Followers](https://img.shields.io/github/followers/marques16bits?style=for-the-badge&logo=github&color=7C3AED&label=Followers)
+![Stars](https://img.shields.io/github/stars/marques16bits?style=for-the-badge&logo=github&color=A855F7&label=Stars)
+![Profile Views](https://komarev.com/ghpvc/?username=marques16bits&style=for-the-badge&color=blueviolet)
 
 </div>
 
@@ -504,6 +559,7 @@ flowchart TD
 - [ ] Implementar pipelines de CI/CD
 - [ ] Desenvolver aplicações na AWS
 - [ ] Aprender arquitetura de microsserviços
+- [ ] Dominar mensageria com Kafka e RabbitMQ
 - [ ] Contribuir com projetos Open Source
 - [ ] Construir um portfólio profissional
 - [ ] Trabalhar no setor bancário ou financeiro
